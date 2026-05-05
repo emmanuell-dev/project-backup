@@ -25,11 +25,7 @@ font-family: "Roboto", sans-serif;
     min-width: 167rem;
     max-width: 192rem;
     margin: 0 auto;
-    min-height: 100vh;
-background: var(--background-color);
-  background-attachment: fixed;
-  background-repeat: no-repeat;
-  background-size: cover;
+    background-color: var(--background-color);
 }
 
 .container{
@@ -37,6 +33,5 @@ background: var(--background-color);
     max-width: 167rem;
     margin: 0 auto;
     padding: 0 2.4rem;
-    position: relative;
-  z-index: 1;
 }
+

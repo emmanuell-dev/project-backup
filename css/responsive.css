@@ -1240,7 +1240,17 @@ input{
 
 }
 
-  
+
+
+
+
+
+
+
+
+
+
+
 /* ====================
    FOR SCREEN WIDTH OF 59rem to 101rem
    ==================== */
@@ -1661,6 +1671,62 @@ input{
 
 */
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* ====================
    FOR SCREEN WIDTH OF 31rem to 77rem
    ==================== */
@@ -1703,14 +1769,10 @@ p{
     font-size: 1.5rem;
   }
     .btn-link{
-    font-size: 1.6rem;
-    width: 15rem;
+    font-size: 1.5rem;
+    width: 18rem;
     padding: 1.5rem;
-    border-radius: 1.5rem;
-
   }
-
-
   
    .margin{
     margin-top: 6rem;
@@ -1781,10 +1843,7 @@ p{
 }
 
 .header-nav{
- background: var(--background-color);
-  background-attachment: fixed;
-  background-repeat: no-repeat;
-  background-size: cover;
+    background-color: #000;
     position: fixed;
     top: 0;
     left: 0;
